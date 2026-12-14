@@ -977,7 +977,6 @@ ul.proj-list li b, ul.proj-list li strong{ color:var(--text-primary); font-weigh
 .cv-facts{ list-style:none; display:flex; flex-direction:column; gap:12px; }
 @media (max-width:899px){ .cv-facts{ margin-top:22px; padding-top:22px; border-top:1px solid var(--hairline); } }
 .cv-facts li{ display:flex; gap:13px; font-size:13px; color:var(--text-secondary); line-height:1.55; }
-.cv-facts li i{ flex:0 0 auto; font-family:var(--font-mono); font-style:normal; font-size:10px; color:var(--amber); padding-top:2px; }
 
 .toolkit{ display:grid; grid-template-columns:1fr; gap:28px; }
 @media (min-width:720px){ .toolkit{ grid-template-columns:1fr 1fr; gap:32px 52px; } }
